@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "MXHAEoKCY4LY4l3JGzhk+kzyNKuwoyNlhtHjB6T3vCU=",
+  "Source": "purchase-test.api",
+  "BasePath": "_content/purchase-test.api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
